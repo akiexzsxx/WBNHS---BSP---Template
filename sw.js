@@ -1,4 +1,4 @@
-const CACHE_NAME = "wbnhs-bsp-shell-v5";
+const CACHE_NAME = "wbnhs-bsp-shell-v4";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -8,9 +8,7 @@ const APP_SHELL = [
   "./icon.svg",
   "./logo.jpg",
   "./icon-192.png",
-  "./icon-512.png",
-  "./templates/default-landscape.png",
-  "./templates/default-portrait.png"
+  "./icon-512.png"
 ];
 
 self.addEventListener("install", event => {
